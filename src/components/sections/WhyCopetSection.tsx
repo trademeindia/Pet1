@@ -24,13 +24,13 @@ export default function WhyCopetSection() {
           <div className="w-full lg:w-[45%] space-y-10 relative z-10 text-center lg:text-left">
             <div className="space-y-6">
               <span className="inline-block px-4 py-1 bg-[#FF6B6B]/10 text-[#FF6B6B] font-extrabold text-xs tracking-[4px] rounded-full uppercase">
-                Why Use Pet Aura?
+                Why Petapoluza?
               </span>
               <h2 className="text-4xl md:text-6xl font-black text-[#1A1A1A] leading-[1] tracking-tight">
-                The Invisible Threat in Their <span className="text-[#FF6B6B]">Daily Routine.</span>
+                Fear-Free Care in <span className="text-[#FF6B6B]">Fremont.</span>
               </h2>
               <p className="text-lg md:text-xl text-[#666] leading-relaxed max-w-xl mx-auto lg:mx-0 font-medium">
-                Common pet products are loaded with synthetic additives that slowly impact your companion's vitality.
+                Gentle, certified groomers and quality pet supplies for your companion.
               </p>
             </div>
 
@@ -41,9 +41,9 @@ export default function WhyCopetSection() {
                     <Shield className="text-[#FF6B6B]" size={28} />
                   </div>
                   <div className="space-y-2">
-                    <h3 className="text-xl md:text-2xl font-black text-[#1A1A1A]">Purity Protection</h3>
+                    <h3 className="text-xl md:text-2xl font-black text-[#1A1A1A]">Fear-Free Certified</h3>
                     <p className="text-gray-600 font-medium leading-relaxed">
-                      Every ingredient is lab-tested and certified organic.
+                      Gentle handling that puts your pet’s comfort and trust first.
                     </p>
                   </div>
                 </div>
@@ -55,9 +55,9 @@ export default function WhyCopetSection() {
                     <Heart className="text-[#4ECDC4]" size={28} />
                   </div>
                   <div className="space-y-2">
-                    <h3 className="text-xl md:text-2xl font-black text-[#1A1A1A]">Holistic Longevity</h3>
+                    <h3 className="text-xl md:text-2xl font-black text-[#1A1A1A]">By Appointment</h3>
                     <p className="text-gray-600 font-medium leading-relaxed">
-                      Formulated to support the complex metabolic needs of your pets.
+                      Unhurried, dedicated grooming sessions for every pet.
                     </p>
                   </div>
                 </div>
@@ -84,7 +84,7 @@ export default function WhyCopetSection() {
               >
                 <div className="space-y-6">
                   <div className="flex justify-between items-center">
-                    <span className="text-[10px] font-black text-gray-400 tracking-[3px] uppercase">Generic Brands</span>
+                    <span className="text-[10px] font-black text-gray-400 tracking-[3px] uppercase">Traditional Salons</span>
                     <AlertCircle className="text-red-400" size={18} />
                   </div>
 
@@ -108,7 +108,7 @@ export default function WhyCopetSection() {
                 </div>
               </motion.div>
 
-              {/* Pet Aura Pure Card */}
+              {/* Petapoluza Card */}
               <motion.div
                 style={{ y: typeof window !== 'undefined' && window.innerWidth > 1024 ? y2 : 0, rotate: typeof window !== 'undefined' && window.innerWidth > 1024 ? rotate2 : 5 }}
                 className="w-full max-w-[300px] aspect-[1/1.5] bg-[#1A1A1A] rounded-[3.5rem] shadow-2xl p-10 border border-white/5 relative overflow-hidden z-20"
@@ -117,7 +117,7 @@ export default function WhyCopetSection() {
 
                 <div className="space-y-8">
                   <div className="flex justify-between items-center">
-                    <span className="text-[10px] font-black text-[#FF6B6B] tracking-[4px] uppercase">Pet Aura Pure</span>
+                    <span className="text-[10px] font-black text-[#FF6B6B] tracking-[4px] uppercase">Petapoluza</span>
                     <Sparkles className="text-[#FFE66D]" size={20} />
                   </div>
 
@@ -133,8 +133,8 @@ export default function WhyCopetSection() {
 
                     <div className="space-y-5">
                       {[
-                        { text: '100% Organic', color: '#FF6B6B' },
-                        { text: 'Raw Nutrition', color: '#4ECDC4' }
+                        { text: 'Fear-Free Certified', color: '#FF6B6B' },
+                        { text: 'By Appointment', color: '#4ECDC4' }
                       ].map((item, i) => (
                         <div key={i} className="flex items-center gap-4">
                           <CheckCircle2 size={20} style={{ color: item.color }} />
@@ -145,8 +145,8 @@ export default function WhyCopetSection() {
 
                     <div className="pt-4">
                       <div className="bg-white/5 rounded-2xl p-4 border border-white/5 text-center">
-                        <div className="text-2xl font-black text-white">99.9<span className="text-[#FF6B6B]">%</span></div>
-                        <span className="text-[8px] text-white/40 uppercase tracking-widest font-black">Purity Rating</span>
+                        <div className="text-2xl font-black text-white">100<span className="text-[#FF6B6B]">%</span></div>
+                        <span className="text-[8px] text-white/40 uppercase tracking-widest font-black">Fear-Free</span>
                       </div>
                     </div>
                   </div>
@@ -157,7 +157,7 @@ export default function WhyCopetSection() {
 
             {/* Bottom Floating Label */}
             <div className="absolute bottom-4 lg:bottom-12 left-1/2 -translate-x-1/2 z-30 glass px-6 py-2 rounded-full shadow-lg border border-black/5 whitespace-nowrap hidden sm:block">
-              <span className="text-[10px] font-black tracking-[3px] text-[#1A1A1A] uppercase italic">Better by design.</span>
+              <span className="text-[10px] font-black tracking-[3px] text-[#1A1A1A] uppercase italic">Fear-Free by design.</span>
             </div>
 
           </div>

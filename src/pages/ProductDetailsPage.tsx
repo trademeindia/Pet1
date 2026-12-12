@@ -47,7 +47,7 @@ export default function ProductDetailsPage() {
             <div className="relative overflow-hidden rounded-[1.75rem] sm:rounded-[2.5rem] bg-white border border-black/5 shadow-[0_8px_30px_rgb(0,0,0,0.05)] aspect-[4/3] group">
               <img
                 src={pexelsUrl(service.images.main, 1200, 900)}
-                alt={`${service.name} — ${service.tag} grooming at Pet Aura`}
+                alt={`${service.name} — ${service.tag} grooming at Petapoluza`}
                 className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-[1.03]"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-black/25 via-transparent to-transparent" />
@@ -65,7 +65,7 @@ export default function ProductDetailsPage() {
               <div className="relative rounded-[1.25rem] sm:rounded-[1.75rem] overflow-hidden aspect-square bg-white border border-black/5 shadow-sm group">
                 <img
                   src={pexelsUrl(service.images.lifestyle, 800, 800)}
-                  alt={`${service.name} in progress at Pet Aura`}
+                  alt={`${service.name} in progress at Petapoluza`}
                   loading="lazy"
                   className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
                 />
@@ -138,11 +138,11 @@ export default function ProductDetailsPage() {
             {/* CTAs */}
             <div className="flex flex-col gap-3">
               <a
-                href="tel:+918618406311"
+                href="tel:2064898631"
                 className="w-full bg-[#1A1A1A] hover:bg-[#FF6B6B] text-white py-4 min-h-[56px] rounded-2xl font-black text-xs tracking-widest uppercase transition-all duration-300 shadow-[0_8px_20px_rgba(26,26,26,0.3)] hover:shadow-[0_15px_30px_rgba(255,107,107,0.4)] hover:-translate-y-0.5 flex items-center justify-center gap-3 no-underline"
               >
                 <Phone size={18} />
-                Book Now — +91 861 840 6311
+                Book Now — 206-489-8631
               </a>
               <div className="flex items-center justify-between px-1">
                 <button className="text-gray-400 hover:text-[#FF6B6B] transition-colors flex items-center gap-2 text-xs font-bold uppercase tracking-wider">
@@ -217,7 +217,7 @@ export default function ProductDetailsPage() {
                 Every session uses pet-safe, premium products and finishes with our signature aroma spritz.
               </p>
               <a
-                href="tel:+918618406311"
+                href="tel:2064898631"
                 className="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl bg-[#FF6B6B] hover:bg-[#ff5252] text-white font-black text-xs uppercase tracking-widest transition-all no-underline whitespace-nowrap shadow-[0_10px_25px_rgba(255,107,107,0.35)]"
               >
                 <Phone size={15} />
@@ -264,15 +264,15 @@ export default function ProductDetailsPage() {
             {[
               {
                 q: 'How do I book an appointment?',
-                a: 'Book online through our website or call us at +91 861 840 6311. We confirm slot availability right away.',
+                a: 'Book online via MoeGo or call us at 206-489-8631. We confirm slot availability right away.',
               },
               {
-                q: 'What is your cancellation policy?',
-                a: 'Free cancellation up to 24 hours before your appointment. Late cancellations or no-shows may be charged.',
+                q: 'What are your hours?',
+                a: 'Retail: Tue–Wed 10–6, Thu–Sun 10–7. Closed Monday. Grooming by appointment.',
               },
               {
                 q: 'Do you groom all pet sizes?',
-                a: 'Yes — we specialise in grooming for all breeds and sizes, from tiny puppies to large dogs.',
+                a: 'Yes — we groom all breeds and sizes, from tiny puppies to large dogs.',
               },
             ].map((item) => (
               <div

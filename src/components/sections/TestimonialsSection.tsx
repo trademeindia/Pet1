@@ -4,31 +4,31 @@ import { Quote, Star } from 'lucide-react'
 const testimonials = [
   {
     id: 1,
-    name: 'Ananya Rao',
-    pet: 'Coco · Golden Retriever',
-    service: 'Full Service',
-    location: 'JP Nagar, Bengaluru',
-    initials: 'AR',
+    name: 'Jamie L.',
+    pet: 'Ruby · Labrador',
+    service: 'Full Groom',
+    location: 'Fremont, Seattle',
+    initials: 'JL',
     accent: '#FF6B6B',
-    text: 'Coco used to tremble at traditional salons, but the Pet Aura team made her completely relaxed right at home. Her coat came out silky soft and smelling wonderful!',
+    text: 'Ruby used to tremble at traditional salons, but the Petapoluza team made her completely relaxed. Her coat came out silky soft and smelling wonderful!',
   },
   {
     id: 2,
-    name: 'Rohan Mehta',
+    name: 'Alex R.',
     pet: 'Milo · Shih Tzu',
-    service: 'Minor Service',
-    location: 'Jayanagar, Bengaluru',
-    initials: 'RM',
+    service: 'Bath & Brush',
+    location: 'Queen Anne, Seattle',
+    initials: 'AR',
     accent: '#2EB8AF',
-    text: 'Super punctual, hygienic, and gentle around Milo’s eyes and paws. The sanitary trim and ear cleaning were spotless—worth every rupee.',
+    text: 'Super punctual, hygienic, and gentle around Milo’s eyes and paws. The sanitary trim and ear cleaning were spotless—worth every dollar.',
   },
   {
     id: 3,
-    name: 'Priya Nair',
+    name: 'Taylor S.',
     pet: 'Bruno · Beagle',
     service: 'Spa / Quick Clean',
-    location: 'Bannerghatta Rd, Bengaluru',
-    initials: 'PN',
+    location: 'Ballard, Seattle',
+    initials: 'TS',
     accent: '#E8A823',
     text: 'The de-shedding treatment made a huge difference for Bruno. No cages, no rush, and he actually wagged his tail throughout the blow-dry!',
   },
@@ -43,10 +43,10 @@ export default function TestimonialsSection() {
             Real Stories
           </span>
           <h2 className="font-['Outfit'] text-4xl sm:text-5xl lg:text-6xl font-black text-[#1A1A1A] leading-[0.98] uppercase tracking-tight mb-4">
-            Loved by <span className="text-[#FF6B6B]">Bengaluru</span> Pet Parents
+            Loved by <span className="text-[#FF6B6B]">Seattle</span> Pet Parents
           </h2>
           <p className="text-base sm:text-lg text-[#555] leading-relaxed font-medium">
-            Calm, cage-free sessions that dogs and pet parents look forward to every month.
+            Calm, cage-free sessions that dogs and pet parents look forward to.
           </p>
         </div>
 

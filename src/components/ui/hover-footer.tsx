@@ -8,7 +8,6 @@ import {
   MapPin,
   MessageSquare,
   Share2,
-  Globe,
   Heart,
   ArrowUpRight,
   Send
@@ -170,11 +169,8 @@ export function HoverFooter() {
         { label: "Home", href: "/" },
         { label: "About", href: "/#about" },
         { label: "Services", href: "/#services" },
-        { label: "Contact us", href: "/#contact" },
-        { label: "Terms & Conditions", href: "/#terms" },
-        { label: "Privacy Policy", href: "/#privacy" },
-        { label: "Refund Policy", href: "/#refund" },
-        { label: "Accessibility Statement", href: "/#accessibility" },
+        { label: "Gallery", href: "/#gallery" },
+        { label: "Contact", href: "/#contact" },
       ],
     },
     {
@@ -191,24 +187,23 @@ export function HoverFooter() {
   const contactInfo = [
     {
       icon: <Mail size={16} className="text-[#FF6B6B]" />,
-      text: "contact@petaura.care",
-      href: "mailto:contact@petaura.care",
+      text: "petapoluza@adogsdreamseattle.com",
+      href: "mailto:petapoluza@adogsdreamseattle.com",
     },
     {
       icon: <Phone size={16} className="text-[#FF6B6B]" />,
-      text: "+91 861 840 6311",
-      href: "tel:+918618406311",
+      text: "206-489-8631",
+      href: "tel:2064898631",
     },
     {
       icon: <MapPin size={16} className="text-[#FF6B6B]" />,
-      text: "HM World City Rd, Royal LakeFront Phase-3 North, JP Nagar 9th Phase, J. P. Nagar, Bengaluru, Kothnur, Karnataka 560108",
+      text: "112 N 36th St, Seattle, WA 98103",
     },
   ];
 
   const socialLinks = [
-    { icon: <MessageSquare size={18} />, label: "Community", href: "#" },
-    { icon: <Share2 size={18} />, label: "Share", href: "#" },
-    { icon: <Globe size={18} />, label: "Website", href: "#" },
+    { icon: <MessageSquare size={18} />, label: "Instagram", href: "https://www.instagram.com/petapoluzafremont/" },
+    { icon: <Share2 size={18} />, label: "Facebook", href: "https://www.facebook.com/petapoluzafremont" },
   ];
 
   return (
@@ -249,24 +244,24 @@ export function HoverFooter() {
 
           {/* Brand column */}
           <div className="col-span-2 sm:col-span-2 md:col-span-1 space-y-6">
-            <Link to="/" className="inline-flex items-center gap-3 group no-underline" aria-label="Pet Aura Home">
+            <Link to="/" className="inline-flex items-center gap-3 group no-underline" aria-label="Petapoluza Home">
               <img
                 src={`${import.meta.env.BASE_URL}logo-dark.png`}
-                alt="Pet Aura Emblem"
+                alt="Petapoluza Emblem"
                 className="w-11 h-11 object-contain transform group-hover:rotate-6 transition-transform duration-300"
               />
               <img
-                src={`${import.meta.env.BASE_URL}pet-aura-wordmark-dark.png`}
-                alt="Pet Aura"
+                src={`${import.meta.env.BASE_URL}pet-aura-wordmark-dark.svg`}
+                alt="Petapoluza"
                 className="h-7 w-auto object-contain"
               />
             </Link>
             <p className="text-white/40 text-sm leading-relaxed font-medium max-w-[260px]">
-              Professional pet grooming services in Bengaluru. Expert, stress-free grooming that keeps pets clean, healthy, and well-groomed.
+              Petapoluza is a Fremont, Seattle pet supply and grooming shop. Fear-Free Certified groomers, retail, and appointment-based grooming.
             </p>
             <div className="flex items-center space-x-2 text-[#FF6B6B] text-[10px] font-bold uppercase tracking-[0.2em]">
               <Heart size={12} fill="currentColor" />
-              <span>Compassionate Care for Your Beloved Pets</span>
+              <span>Fear-Free Care for Your Beloved Pets</span>
             </div>
           </div>
 
@@ -350,10 +345,10 @@ export function HoverFooter() {
             {/* Copyright */}
             <div className="flex flex-col items-center sm:items-end gap-1.5">
               <p className="text-white/30 font-semibold tracking-tight text-xs text-center sm:text-right">
-                &copy; {new Date().getFullYear()} Pet Aura. Compassionate Care for Your Beloved Pets.
+                &copy; {new Date().getFullYear()} Petapoluza. Fear-Free Care for Your Beloved Pets.
               </p>
               <p className="text-white/20 font-bold tracking-widest text-[9px] uppercase text-center sm:text-right">
-                designed by Digital Doctors.
+                Fremont, Seattle.
               </p>
             </div>
           </div>
@@ -363,7 +358,7 @@ export function HoverFooter() {
       {/* ── Decorative text hover effect (desktop only) ── */}
       <div className="hidden lg:flex relative z-0 w-full pointer-events-none select-none justify-center items-center pb-8 pt-4">
         <div className="w-full max-w-[90%] md:max-w-5xl pointer-events-auto transition-opacity duration-500">
-          <TextHoverEffect text="PET AURA" className="z-10" />
+          <TextHoverEffect text="PETAPOLUZA" className="z-10" />
         </div>
       </div>
 

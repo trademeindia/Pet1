@@ -94,26 +94,22 @@ export default function LandingPage() {
         </div>
 
         <div className="hero-content">
-          <span className="subtitle">Pet Aura · Bengaluru</span>
+          <span className="subtitle">Petapoluza · Fremont, Seattle</span>
           <h1>
             Give Your Pet the <span className="text-[var(--primary)]">Royal</span> Treatment
           </h1>
           <p>
-            Expert, stress-free grooming tailored for every breed and size—right at your doorstep or studio.
+            Fear-Free Certified grooming and pet supplies in Fremont, Seattle. Book your appointment online via MoeGo.
           </p>
           <div className="hero-buttons">
             <a
-              href="#services"
-              onClick={(e) => {
-                e.preventDefault()
-                document.getElementById('services')?.scrollIntoView({ behavior: 'smooth', block: 'start' })
-              }}
+              href="https://booking.moego.pet/ol/book?name=Petapoluza"
               className="btn btn-primary no-underline flex items-center gap-2"
             >
-              See Services
+              Book Now
               <ArrowRight size={18} />
             </a>
-            <a href="tel:+918618406311" className="btn btn-secondary no-underline">
+            <a href="tel:2064898631" className="btn btn-secondary no-underline">
               <Phone size={17} />
               Call Now
             </a>

@@ -14,9 +14,9 @@ const features = [
   {
     icon: Home,
     color: '#FF6B6B',
-    title: 'Comfort of Home',
+    title: 'Fear-Free Certified',
     description:
-      'Stress-free grooming in a familiar environment—no travel, no cage anxiety, just a calm, happy pet.',
+      'Groomers certified in Fear-Free handling for calm, gentle, stress-free sessions.',
   },
   {
     icon: Award,
@@ -35,9 +35,9 @@ const features = [
   {
     icon: Clock,
     color: '#1A1A1A',
-    title: 'Time-Saving Convenience',
+    title: 'By Appointment',
     description:
-      'Flexible scheduling across Bengaluru that works around your routine, making grooming effortless.',
+      'Grooming by appointment so every pet gets dedicated, unhurried care.',
   },
   {
     icon: ShieldCheck,
@@ -63,16 +63,16 @@ export default function AboutUsSection() {
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center mb-14 md:mb-16">
           <div className="lg:col-span-7 text-center lg:text-left">
             <span className="inline-block px-4 py-1.5 bg-[#FF6B6B]/10 text-[#FF6B6B] font-black text-[11px] tracking-[3px] rounded-full uppercase mb-5">
-              About Pet Aura
+              About Petapoluza
             </span>
             <h2 className="font-['Outfit'] text-4xl sm:text-5xl lg:text-6xl font-black text-[#1A1A1A] leading-[0.98] tracking-tight uppercase mb-5">
-              Pampering Pets with{' '}
-              <span className="text-[#FF6B6B]">Passion</span> &amp; Style
+              Fear-Free Grooming in{' '}
+              <span className="text-[#FF6B6B]">Fremont</span>
             </h2>
             <p className="text-base sm:text-lg text-[#555] leading-relaxed max-w-2xl mx-auto lg:mx-0 font-medium">
-              At Pet Aura, grooming is more than a haircut—it&apos;s a calm spa ritual for
-              your best friend. Using hypoallergenic formulas and gentle handling, our
-              Bengaluru stylists help every breed look and feel extraordinary.
+              Petapoluza is a Fremont, Seattle pet supply and grooming shop. Our
+              Fear-Free Certified groomers give every companion calm, gentle care in
+              a stress-free studio—plus supplies and treats for your best friend.
             </p>
           </div>
 
@@ -155,7 +155,7 @@ export default function AboutUsSection() {
             }}
             className="inline-flex items-center gap-2.5 px-7 py-3.5 rounded-2xl bg-[#1A1A1A] hover:bg-[#FF6B6B] text-white font-black uppercase text-xs tracking-widest transition-all shadow-md no-underline"
           >
-            <span>Explore Grooming Packages</span>
+            <span>Book Online via MoeGo</span>
             <ArrowRight size={15} />
           </a>
         </div>

@@ -51,10 +51,10 @@ export function generateResponse(query: string): ChatResponse {
     return { content: greeting }
   }
 
-  // Navigation patterns for Pet Aura website sections
+  // Navigation patterns for Petapoluza website sections
   const navigationPatterns: Record<string, { keywords: string[]; page: string; response: string }> = {
     store: { keywords: ['go to store', 'show store', 'open store', 'shop page', 'store page', 'take me to store', 'services page', 'grooming services'], page: '/store', response: 'Woof! Let me take you to our services page! Here are all our professional pet grooming services!' },
-    home: { keywords: ['go home', 'home page', 'main page', 'go to home', 'back to home', 'landing page'], page: '/', response: 'Taking you back to the Pet Aura homepage!' },
+    home: { keywords: ['go home', 'home page', 'main page', 'go to home', 'back to home', 'landing page'], page: '/', response: 'Taking you back to the Petapoluza homepage!' },
     about: { keywords: ['about us', 'about page', 'team', 'groomer', 'our story'], page: '/#about', response: 'Let me show you our About Us section!' },
     services: { keywords: ['services', 'grooming services', 'service page', 'show services'], page: '/#services', response: 'Let me take you to our grooming services section!' },
     contact: { keywords: ['contact us', 'contact page', 'location', 'address', 'book appointment', 'book'], page: '/#contact', response: 'Taking you to our Contact Us section!' },

@@ -15,19 +15,19 @@ export default function ContactSection() {
     {
       icon: <MapPin size={20} className="text-[#FF6B6B]" />,
       label: 'Studio Address',
-      text: 'HM World City Rd, Royal LakeFront Phase-3 North, JP Nagar 9th Phase, J. P. Nagar, Bengaluru, Kothnur, Karnataka 560108',
+      text: '112 N 36th St, Seattle, WA 98103',
     },
     {
       icon: <Mail size={20} className="text-[#2EB8AF]" />,
       label: 'Email Us',
-      text: 'contact@petaura.care',
-      href: 'mailto:contact@petaura.care',
+      text: 'petapoluza@adogsdreamseattle.com',
+      href: 'mailto:petapoluza@adogsdreamseattle.com',
     },
     {
       icon: <Phone size={20} className="text-[#E8A823]" />,
       label: 'Call for Bookings',
-      text: '+91 861 840 6311',
-      href: 'tel:+918618406311',
+      text: '206-489-8631',
+      href: 'tel:2064898631',
     },
   ]
 
@@ -54,8 +54,7 @@ export default function ContactSection() {
             Get in <span className="text-[#FF6B6B]">Touch</span>
           </h2>
           <p className="text-base sm:text-lg text-[#555] leading-relaxed font-medium">
-            Your pet&apos;s well-being is our priority. Reach out to schedule a
-            home or studio grooming session in Bengaluru.
+            Visit our Fremont studio or book a grooming appointment online via MoeGo.
           </p>
         </div>
 
@@ -94,13 +93,13 @@ export default function ContactSection() {
 
             <div className="p-6 rounded-[1.75rem] bg-[#1A1A1A] text-white">
               <p className="text-[11px] font-black uppercase tracking-[2px] text-[#FFE66D] mb-1.5">
-                Grooming Hours
+                Retail Hours
               </p>
               <p className="font-['Outfit'] text-lg font-bold">
-                Monday – Sunday · 9:00 AM – 8:00 PM
+                Tue–Wed 10–6 · Thu–Sun 10–7
               </p>
               <p className="text-xs text-white/60 mt-1 font-medium">
-                Same-week doorstep slots available across South Bengaluru.
+                Closed Monday · Grooming by appointment
               </p>
             </div>
           </div>
@@ -116,8 +115,8 @@ export default function ContactSection() {
                   Message Received!
                 </h3>
                 <p className="text-sm sm:text-base text-[#666] max-w-md font-medium mb-6">
-                  Thank you for reaching out to Pet Aura. Our grooming coordinator
-                  will contact you shortly—or call us directly at +91 861 840 6311.
+                  Thank you for reaching out to Petapoluza. Our grooming coordinator
+                  will contact you shortly—or call us directly at 206-489-8631.
                 </p>
                 <button
                   type="button"

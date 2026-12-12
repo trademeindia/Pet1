@@ -80,7 +80,7 @@ export default function ServicesSection() {
               <PawPrint size={13} className="text-white" />
             </span>
             <span className="text-[#1A1A1A] font-black text-[10px] sm:text-[11px] tracking-[2.5px] sm:tracking-[3px] uppercase">
-              Royal Grooming Services
+              Fear-Free Grooming Services
             </span>
           </div>
 
@@ -92,7 +92,7 @@ export default function ServicesSection() {
           </h2>
 
           <p className="text-sm sm:text-base lg:text-lg text-[#555] leading-relaxed font-medium px-2">
-            Cage-free, 1-on-1 grooming crafted for every breed and size across Bengaluru.
+            Fear-Free Certified grooming for every breed and size in Fremont, Seattle.
             Transparent pricing with zero hidden add-ons.
           </p>
 
@@ -155,7 +155,7 @@ export default function ServicesSection() {
                 <div className="relative h-52 sm:h-48 lg:h-52 w-full overflow-hidden bg-[#E9ECEF]">
                   <img
                     src={pexelsUrl(service.images.main, 800, 560)}
-                    alt={`${service.name} — ${service.tag} grooming at Pet Aura`}
+                    alt={`${service.name} — ${service.tag} grooming at Petapoluza`}
                     loading="lazy"
                     decoding="async"
                     className="h-full w-full object-cover transition-transform duration-[900ms] ease-out group-hover:scale-[1.06]"
@@ -289,9 +289,9 @@ export default function ServicesSection() {
                       />
                     </Link>
                     <a
-                      href="tel:+918618406311"
+                      href="tel:2064898631"
                       aria-label={`Call to book ${service.name}`}
-                      title="Call +91 861 840 6311"
+                      title="Call 206-489-8631"
                       className="w-11 h-11 rounded-xl bg-[#F3F4F6] hover:bg-[#1A1A1A] text-[#1A1A1A] hover:text-white flex items-center justify-center transition-colors flex-shrink-0"
                     >
                       <Phone size={16} />
@@ -322,7 +322,7 @@ export default function ServicesSection() {
           <div className="relative z-10 flex flex-col lg:flex-row items-center justify-between gap-7 sm:gap-8 text-center lg:text-left">
             <div className="max-w-2xl space-y-3 sm:space-y-4">
               <div className="inline-flex flex-wrap items-center justify-center lg:justify-start gap-2 sm:gap-2.5">
-                {['100% Cage-Free', 'Certified Stylists', 'Doorstep & Studio'].map(
+                {['100% Cage-Free', 'Fear-Free Certified', 'By Appointment'].map(
                   (pill) => (
                     <span
                       key={pill}
@@ -340,26 +340,25 @@ export default function ServicesSection() {
                 <span className="text-[#FF6B6B]">The Royal Treatment?</span>
               </h3>
               <p className="text-white/65 text-sm sm:text-base leading-relaxed font-medium">
-                Book an appointment today in Bengaluru and let our certified stylists
-                pamper your companion with stress-free, loving care.
+                Book your Fremont grooming appointment online via MoeGo.
+                Fear-Free Certified care for dogs and cats of every breed.
               </p>
             </div>
 
             <div className="flex flex-col sm:flex-row items-center gap-3 w-full lg:w-auto flex-shrink-0">
               <a
-                href="tel:+918618406311"
+                href="https://booking.moego.pet/ol/book?name=Petapoluza"
                 className="w-full sm:w-auto inline-flex items-center justify-center gap-3 px-7 py-4 rounded-2xl bg-[#FF6B6B] hover:bg-[#ff5252] text-white font-black text-sm uppercase tracking-wider shadow-[0_10px_30px_rgba(255,107,107,0.4)] hover:scale-[1.02] transition-all no-underline whitespace-nowrap"
               >
                 <Phone size={18} />
-                <span>+91 861 840 6311</span>
+                <span>Book Online</span>
               </a>
-              <Link
-                to="/store"
+              <a
+                href="tel:2064898631"
                 className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-4 rounded-2xl bg-white/10 hover:bg-white/20 text-white font-black text-xs uppercase tracking-widest transition-all no-underline whitespace-nowrap"
               >
-                <span>Compare All</span>
-                <ArrowRight size={15} />
-              </Link>
+                <span>206-489-8631</span>
+              </a>
             </div>
           </div>
         </motion.div>

@@ -3,36 +3,28 @@ import { Award, Sparkles } from 'lucide-react'
 
 const teamMembers = [
   {
-    name: 'Guy Deever',
-    initials: 'GD',
-    role: 'Senior Groomer',
-    specialty: 'Breed Styling & Stress-Free Care',
+    name: 'Moe Go',
+    initials: 'MG',
+    role: 'Head Groomer',
+    specialty: 'Fear-Free Handling & Breed Styling',
     accent: '#FF6B6B',
-    bio: 'Certified pet stylist with years of experience in gentle grooming techniques for pets of all breeds and sizes.',
+    bio: 'Fear-Free Certified groomer with years of experience in gentle handling for pets of all breeds and sizes.',
   },
   {
-    name: 'Tom Gil',
-    initials: 'TG',
+    name: 'Pet A. Poluza',
+    initials: 'PP',
     role: 'Lead Coat Specialist',
     specialty: 'De-shedding & Spa Treatments',
     accent: '#2EB8AF',
-    bio: 'Experienced groomer passionate about animal comfort. Tom brings patience, precision, and genuine warmth to every session.',
+    bio: 'Experienced groomer passionate about animal comfort, bringing patience and warmth to every session.',
   },
   {
-    name: 'Shaniya Aaron',
-    initials: 'SA',
+    name: 'Fremont Friend',
+    initials: 'FF',
     role: 'Pet Stylist',
     specialty: 'Shaping & Aroma Finishes',
     accent: '#E8A823',
-    bio: 'Dedicated stylist committed to premium, gentle grooming experiences so every pet leaves looking and feeling fabulous.',
-  },
-  {
-    name: 'Riley Noy',
-    initials: 'RN',
-    role: 'Puppy & Care Stylist',
-    specialty: 'Gentle Handling & First Trims',
-    accent: '#1A1A1A',
-    bio: 'Professional groomer specializing in modern cuts and calm, reassuring handling for nervous pets and puppies.',
+    bio: 'Dedicated stylist committed to premium, gentle grooming so every pet leaves looking and feeling fabulous.',
   },
 ]
 
@@ -45,12 +37,12 @@ export default function TeamSection() {
             Meet Our Team
           </span>
           <h2 className="font-['Outfit'] text-4xl sm:text-5xl lg:text-6xl font-black text-[#1A1A1A] leading-[0.98] uppercase tracking-tight mb-4">
-            Experienced{' '}
-            <span className="text-[#FF6B6B]">Paw</span> Professionals
+            Fear-Free{' '}
+            <span className="text-[#FF6B6B]">Groomers</span>
           </h2>
           <p className="text-base sm:text-lg text-[#555] leading-relaxed font-medium">
-            Our certified pet stylists combine technical skill with patient, loving
-            care for every companion we meet.
+            Our certified pet stylists combine gentle handling with loving care
+            for every companion we meet.
           </p>
         </div>
 

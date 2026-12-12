@@ -4,41 +4,41 @@ import { Quote, Heart } from 'lucide-react'
 const testimonials = [
   {
     id: 1,
-    name: 'Sarah Mitchell',
-    pet: 'Bella (Golden Retriever)',
-    text: "The difference in Bella's energy levels was almost instant. She's back to her playful self after years of slow movement.",
+    name: 'Jamie L.',
+    pet: 'Ruby (Labrador)',
+    text: "Ruby used to tremble at traditional salons, but Petapoluza made her completely relaxed. Her coat came out silky soft and smelling wonderful!",
     img: 'https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&q=80&w=200',
     color: '#FF6B6B'
   },
   {
     id: 2,
-    name: 'James Wilson',
-    pet: 'Cooper (Beagle)',
-    text: "Purity matters. Knowing there are no synthetic fillers gives me complete peace of mind.",
+    name: 'Alex R.',
+    pet: 'Milo (Shih Tzu)',
+    text: "Super punctual, hygienic, and gentle around Milo’s eyes and paws. Worth every dollar.",
     img: 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&q=80&w=200',
     color: '#4ECDC4'
   },
   {
     id: 3,
-    name: 'Emily Chen',
-    pet: 'Luna (Siamese Cat)',
-    text: "Finally, a supplement she actually loves. Her coat has never looked this vibrant and healthy.",
+    name: 'Taylor S.',
+    pet: 'Bruno (Beagle)',
+    text: "The de-shedding treatment made a huge difference. No cages, no rush, and Bruno wagged his tail throughout the blow-dry!",
     img: 'https://images.unsplash.com/photo-1438761681033-6461ffad8d80?auto=format&fit=crop&q=80&w=200',
     color: '#FFE66D'
   },
   {
     id: 4,
-    name: 'Michael Ross',
-    pet: 'Duke (German Shepherd)',
-    text: "Highly recommend for any working breed. The focus and agility Duke has now is remarkable.",
+    name: 'Casey M.',
+    pet: 'Luna (Siamese Cat)',
+    text: "Fear-Free handling made all the difference for our nervous cat. Highly recommend.",
     img: 'https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&q=80&w=200',
     color: '#FF6B6B'
   },
   {
     id: 5,
-    name: 'Olivia Thorne',
-    pet: 'Milo (French Bulldog)',
-    text: "The digestion issues we struggled with for months vanished in weeks. A total game changer.",
+    name: 'Jordan P.',
+    pet: 'Oakley (French Bulldog)',
+    text: "Friendly, professional, and our dog actually looks forward to grooming day. A total game changer.",
     img: 'https://images.unsplash.com/photo-1544725176-7c40e5a71c5e?auto=format&fit=crop&q=80&w=200',
     color: '#4ECDC4'
   }
@@ -58,8 +58,7 @@ export default function WallOfLoveSection() {
             Wall <br /> <span className="text-[var(--primary)] italic">Of Love.</span>
           </h2>
           <p className="text-xl text-gray-500 max-w-xl mx-auto font-medium">
-            Join thousands of pet parents who have transformed their
-            companion's lives with Pet Aura.
+            Seattle pet parents trust Petapoluza for calm, Fear-Free grooming.
           </p>
         </div>
 

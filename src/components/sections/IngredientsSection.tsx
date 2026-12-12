@@ -2,30 +2,30 @@ import { motion } from 'framer-motion'
 
 const ingredients = [
   {
-    name: 'Certified Stylists',
-    title: 'Professional Grooming Experts',
-    desc: 'Certified professionals who combine skill, care, and a true love for animals.',
+    name: 'Fear-Free Certified',
+    title: 'Gentle, Stress-Free Handling',
+    desc: 'Certified Fear-Free groomers who put your pet’s comfort and trust first.',
     src: 'https://images.unsplash.com/photo-1552053738261-2105067597d7?auto=format&fit=crop&q=80&w=600',
     color: '#FF6B6B'
   },
   {
     name: 'Hypoallergenic Products',
     title: 'Premium, Safe Products',
-    desc: 'Premium, hypoallergenic shampoos and gentle products for your pet\'s skin and coat.',
+    desc: 'Hypoallergenic shampoos and gentle products for your pet’s skin and coat.',
     src: 'https://images.unsplash.com/photo-1596695505730-3602d9739761?auto=format&fit=crop&q=80&w=600',
     color: '#4ECDC4'
   },
   {
     name: '1-on-1 Attention',
     title: 'Personalized Care',
-    desc: 'No cages or crowded salons—your pet gets calm, personalized care from start to finish.',
+    desc: 'No cages or crowded salons—your pet gets calm, personalized care start to finish.',
     src: 'https://images.unsplash.com/photo-1583511655458-319e0701237d?auto=format&fit=crop&q=80&w=600',
     color: '#FFE66D'
   },
   {
-    name: 'Stress-Free Environment',
-    title: 'Safe & Welcoming Space',
-    desc: 'A safe and welcoming environment where your furry friends receive top-notch care.',
+    name: 'By Appointment',
+    title: 'Unhurried, Dedicated Time',
+    desc: 'Grooming by appointment so every pet gets the full, unhurried session they deserve.',
     src: 'https://images.unsplash.com/photo-1551963753-eb9937e96537?auto=format&fit=crop&q=80&w=600',
     color: '#1A1A1A'
   }
@@ -41,11 +41,11 @@ export default function IngredientsSection() {
               Our Commitment
             </span>
             <h2 className="text-4xl md:text-8xl font-black leading-[0.9] uppercase font-['Outfit']">
-              Expert <br /> <span className="text-[#FF6B6B]">Pet Care.</span>
+              Fear-Free <br /> <span className="text-[#FF6B6B]">Pet Care.</span>
             </h2>
           </div>
           <p className="text-base md:text-xl text-white/50 max-w-md font-medium leading-relaxed text-center lg:text-left">
-            We believe every pet deserves expert, stress-free grooming that keeps them clean, healthy, and happy.
+            Fear-Free Certified grooming and pet supplies in Fremont, Seattle.
           </p>
         </div>
       </div>

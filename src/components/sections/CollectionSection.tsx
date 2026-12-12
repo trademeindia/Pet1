@@ -6,33 +6,33 @@ import { pexelsUrl } from '../../lib/services'
 const products = [
   {
     id: 1,
-    name: 'DryBath',
-    category: 'Pet Aura Essentials',
-    price: '₹280.00',
+    name: 'Hypoallergenic Shampoo',
+    category: 'Petapoluza Essentials',
+    price: '$18.00',
     image: pexelsUrl(8498543, 700, 875),
     color: '#FF6B6B'
   },
   {
     id: 2,
-    name: 'BioClin - Pet-Safe Shelter Cleaner',
-    category: 'Home Hygiene',
-    price: '₹215.00',
+    name: 'De-shedding Brush',
+    category: 'Home Grooming',
+    price: '$22.00',
     image: pexelsUrl(19145883, 700, 875),
     color: '#4ECDC4'
   },
   {
     id: 3,
-    name: 'Yummy Yummy',
-    category: 'Pet Aura Treats',
-    price: '₹275.00',
+    name: 'Pet Treats',
+    category: 'Petapoluza Treats',
+    price: '$12.00',
     image: pexelsUrl(9986352, 700, 875),
     color: '#FFE66D'
   },
   {
     id: 4,
-    name: 'Sorbent',
+    name: 'Paw Balm',
     category: 'Pure Care',
-    price: '₹270.00',
+    price: '$14.00',
     image: pexelsUrl(7474576, 700, 875),
     color: '#1A1A1A'
   }
@@ -48,11 +48,11 @@ export default function CollectionSection() {
               Curated Collections
             </span>
             <h2 className="text-5xl md:text-7xl font-black text-[#1A1A1A] leading-[0.9] uppercase font-['Outfit'] text-center lg:text-left">
-              Featured <br /> <span className="text-[var(--primary)]">Essentials.</span>
+              Pet Supplies <br /> <span className="text-[var(--primary)]">In Store.</span>
             </h2>
           </div>
           <Link to="/store" className="flex items-center gap-4 text-[#1A1A1A] font-black group">
-            <span className="text-lg tracking-tight border-b-2 border-black/10 group-hover:border-[var(--primary)] transition-all">View All Products</span>
+            <span className="text-lg tracking-tight border-b-2 border-black/10 group-hover:border-[var(--primary)] transition-all">View All Supplies</span>
             <div className="w-12 h-12 rounded-full border border-black/10 flex items-center justify-center group-hover:bg-[var(--primary)] group-hover:text-white group-hover:border-transparent transition-all">
               <ArrowRight size={20} />
             </div>

@@ -22,7 +22,7 @@ export default function StorePage() {
                 <span className="text-[#FF6B6B]">Grooming Services</span>.
               </h1>
               <p className="mt-4 text-sm sm:text-base text-[#555] font-medium leading-relaxed max-w-xl">
-                Cage-free, one-on-one grooming for every breed and size in Bengaluru.
+                Fear-Free Certified grooming for every breed and size in Fremont, Seattle.
                 Pick a package—transparent pricing, no hidden add-ons.
               </p>
             </div>
@@ -46,7 +46,7 @@ export default function StorePage() {
               <div className="relative aspect-[4/5] sm:aspect-[4/4.4] w-full overflow-hidden bg-[#E9ECEF]">
                 <img
                   src={pexelsUrl(service.images.main, 800, 1000)}
-                  alt={`${service.name} — ${service.tag} grooming at Pet Aura`}
+                  alt={`${service.name} — ${service.tag} grooming at Petapoluza`}
                   loading="lazy"
                   decoding="async"
                   className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
@@ -129,11 +129,11 @@ export default function StorePage() {
             </p>
           </div>
           <a
-            href="tel:+918618406311"
+            href="https://booking.moego.pet/ol/book?name=Petapoluza"
             className="inline-flex items-center justify-center gap-3 px-7 py-4 rounded-2xl bg-[#FF6B6B] hover:bg-[#ff5252] text-white font-black text-sm uppercase tracking-wider shadow-[0_10px_30px_rgba(255,107,107,0.4)] hover:scale-[1.02] transition-all no-underline whitespace-nowrap"
           >
             <Phone size={18} />
-            +91 861 840 6311
+            Book Online
           </a>
         </div>
       </main>

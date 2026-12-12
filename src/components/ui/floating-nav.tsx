@@ -58,7 +58,8 @@ export default function FloatingNav() {
     { name: 'Home', path: '/' },
     { name: 'About', path: '/#about' },
     { name: 'Services', path: '/#services' },
-    { name: 'Contact us', path: '/#contact' }
+    { name: 'Gallery', path: '/#gallery' },
+    { name: 'Contact', path: '/#contact' }
   ]
 
   return (
@@ -85,9 +86,9 @@ export default function FloatingNav() {
 
         {/* Center Logo */}
         <div className="flex items-center">
-          <Link to="/" className="flex items-center gap-2.5" aria-label="Pet Aura Home">
-            <img src={`${import.meta.env.BASE_URL}logo.png`} alt="Pet Aura Emblem" className="w-9 h-9 md:w-11 md:h-11 object-contain" />
-            <img src={`${import.meta.env.BASE_URL}pet-aura-wordmark.png`} alt="Pet Aura" className="h-5 md:h-7 w-auto object-contain" />
+          <Link to="/" className="flex items-center gap-2.5" aria-label="Petapoluza Home">
+            <img src={`${import.meta.env.BASE_URL}logo.png`} alt="Petapoluza Emblem" className="w-9 h-9 md:w-11 md:h-11 object-contain" />
+            <img src={`${import.meta.env.BASE_URL}pet-aura-wordmark.svg`} alt="Petapoluza" className="h-5 md:h-7 w-auto object-contain" />
           </Link>
         </div>
 
@@ -101,10 +102,13 @@ export default function FloatingNav() {
             <CalendarCheck size={18} />
           </Link>
 
-          <Link to="/store" className="hidden lg:flex items-center gap-2.5 px-7 h-12 rounded-2xl text-white font-black text-xs tracking-widest uppercase transition-all bg-[#FF6B6B] hover:bg-[#ff5252] hover:scale-105 shadow-lg no-underline">
+          <a
+            href="https://booking.moego.pet/ol/book?name=Petapoluza"
+            className="hidden lg:flex items-center gap-2.5 px-7 h-12 rounded-2xl text-white font-black text-xs tracking-widest uppercase transition-all bg-[#FF6B6B] hover:bg-[#ff5252] hover:scale-105 shadow-lg no-underline"
+          >
             <CalendarCheck size={16} />
-            Book Appointment
-          </Link>
+            Book Online
+          </a>
 
           <button
             onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
@@ -126,7 +130,7 @@ export default function FloatingNav() {
             className="absolute top-20 left-4 right-4 bg-white/95 backdrop-blur-2xl rounded-3xl p-8 shadow-2xl border border-black/5 lg:hidden z-[110]"
           >
             <div className="flex flex-col gap-8 text-center">
-              {[...navItems, { name: 'Join The Pack', path: '/store' }].map((item) => (
+              {[...navItems, { name: 'Book Online', path: '/store' }].map((item) => (
                 <Link
                   key={item.name}
                   to={item.path}

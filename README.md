@@ -1,8 +1,8 @@
-# Pet Aura — Pet Grooming Website
+# Petapoluza — Pet Grooming Website
 
-**Live site:** https://digital-doctorz.github.io/PET-AURA-WEBSITE-CLIENT/
+**Live site:** https://digital-doctorz.github.io/PETAPOLUZA-WEBSITE-CLIENT/
 
-Professional pet grooming website for Bengaluru, built with React, Vite, TypeScript, and Tailwind CSS.
+Pet supply and Fear-Free Certified grooming website for Fremont, Seattle, built with React, Vite, TypeScript, and Tailwind CSS.
 
 ## Features
 
